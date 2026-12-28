@@ -1,0 +1,9 @@
+services:
+  bot:
+    build: .
+    container_name: british_tea
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./users.db:/app/users.db
