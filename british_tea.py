@@ -119,8 +119,7 @@ async def send_phrases(chat_id: int, reply_message: types.Message, instructions_
     if instructions_intro:
         await reply_message.answer(
             '🏋️ <b>Тренировка началась!</b>\n'
-            'Отправляй подходящий артикль: <b>a</b>, <b>the</b> или <b>-</b> <i>(нет артикля)</i>\n\n'
-            'Чтобы закончить, напиши <b>/stop</b>.',
+            'Выбирай подходящий артикль: <b>a</b>, <b>the</b> или <b>без артикля</b>\n\n',
             parse_mode='HTML'
         )
 
